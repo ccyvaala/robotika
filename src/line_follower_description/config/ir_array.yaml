@@ -1,0 +1,6 @@
+# Konfigurasi posisi fisik 5 sensor IR dari kiri ke kanan (meter relatif terhadap base_link)
+ir_array:
+  sensor_count: 5
+  forward_offset_x: 0.16
+  lateral_offsets_y: [0.070, 0.032, 0.000, -0.032, -0.070]
+  active_logic: 1  # 1 = garis hitam terdeteksi, 0 = lantai putih

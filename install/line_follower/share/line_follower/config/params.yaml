@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    kp: 1.35
+    ki: 0.0
+    kd: 0.10
+    max_angular_vel: 2.8
+    base_linear_vel: 0.23
+    turn_linear_vel: 0.16
+    sharp_turn_angular: 1.95
+    search_angular: 1.50
+    stop_confirm_ticks: 10
+    gap_bridge_ticks: 26

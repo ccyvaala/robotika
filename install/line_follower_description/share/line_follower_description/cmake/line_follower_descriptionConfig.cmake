@@ -1,0 +1,1 @@
+/home/nova/line_follower_ws/build/line_follower_description/ament_cmake_core/line_follower_descriptionConfig.cmake

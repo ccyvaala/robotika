@@ -1,0 +1,138 @@
+<?xml version="1.0"?>
+<robot name="line_follower">
+
+  <link name="base_footprint"/>
+
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0.033" rpy="0 0 0"/>
+  </joint>
+
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.025" rpy="0 0 0"/>
+      <geometry><box size="0.24 0.17 0.05"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.025" rpy="0 0 0"/>
+      <geometry><box size="0.24 0.17 0.05"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="1.4"/>
+      <origin xyz="0 0 0.025" rpy="0 0 0"/>
+      <inertia ixx="0.004" ixy="0" ixz="0" iyy="0.008" iyz="0" izz="0.010"/>
+    </inertial>
+  </link>
+
+  <link name="left_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.033" length="0.022"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.033" length="0.022"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel"/>
+    <origin xyz="0.03 0.10 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <link name="right_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.033" length="0.022"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.033" length="0.022"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="right_wheel"/>
+    <origin xyz="0.03 -0.10 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <link name="caster_wheel">
+    <visual><geometry><sphere radius="0.018"/></geometry></visual>
+    <collision><geometry><sphere radius="0.018"/></geometry></collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.00002" ixy="0" ixz="0" iyy="0.00002" iyz="0" izz="0.00002"/>
+    </inertial>
+  </link>
+
+  <joint name="caster_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="caster_wheel"/>
+    <origin xyz="-0.085 0 -0.015" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Bar 5 Sensor IR -->
+  <link name="ir_bar_link">
+    <visual><geometry><box size="0.02 0.16 0.01"/></geometry></visual>
+  </link>
+  <joint name="ir_bar_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="ir_bar_link"/>
+    <origin xyz="0.15 0 -0.01" rpy="0 0 0"/>
+  </joint>
+
+  <link name="ir_0_link"><visual><geometry><box size="0.012 0.012 0.012"/></geometry></visual></link>
+  <joint name="ir_0_joint" type="fixed"><parent link="base_link"/><child link="ir_0_link"/><origin xyz="0.16 0.070 -0.015"/></joint>
+
+  <link name="ir_1_link"><visual><geometry><box size="0.012 0.012 0.012"/></geometry></visual></link>
+  <joint name="ir_1_joint" type="fixed"><parent link="base_link"/><child link="ir_1_link"/><origin xyz="0.16 0.032 -0.015"/></joint>
+
+  <link name="ir_2_link"><visual><geometry><box size="0.012 0.012 0.012"/></geometry></visual></link>
+  <joint name="ir_2_joint" type="fixed"><parent link="base_link"/><child link="ir_2_link"/><origin xyz="0.16 0.000 -0.015"/></joint>
+
+  <link name="ir_3_link"><visual><geometry><box size="0.012 0.012 0.012"/></geometry></visual></link>
+  <joint name="ir_3_joint" type="fixed"><parent link="base_link"/><child link="ir_3_link"/><origin xyz="0.16 -0.032 -0.015"/></joint>
+
+  <link name="ir_4_link"><visual><geometry><box size="0.012 0.012 0.012"/></geometry></visual></link>
+  <joint name="ir_4_joint" type="fixed"><parent link="base_link"/><child link="ir_4_link"/><origin xyz="0.16 -0.070 -0.015"/></joint>
+
+  <gazebo reference="base_link"><material>Gazebo/Blue</material></gazebo>
+  <gazebo reference="left_wheel"><material>Gazebo/Black</material><mu1>1.0</mu1><mu2>1.0</mu2></gazebo>
+  <gazebo reference="right_wheel"><material>Gazebo/Black</material><mu1>1.0</mu1><mu2>1.0</mu2></gazebo>
+  <gazebo reference="caster_wheel"><material>Gazebo/Grey</material><mu1>0.0</mu1><mu2>0.0</mu2></gazebo>
+  <gazebo reference="ir_0_link"><material>Gazebo/Red</material></gazebo>
+  <gazebo reference="ir_1_link"><material>Gazebo/Red</material></gazebo>
+  <gazebo reference="ir_2_link"><material>Gazebo/Red</material></gazebo>
+  <gazebo reference="ir_3_link"><material>Gazebo/Red</material></gazebo>
+  <gazebo reference="ir_4_link"><material>Gazebo/Red</material></gazebo>
+
+  <gazebo>
+    <plugin name="diff_drive" filename="libgazebo_ros_diff_drive.so">
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>0.20</wheel_separation>
+      <wheel_diameter>0.066</wheel_diameter>
+      <max_wheel_torque>10</max_wheel_torque>
+      <command_topic>cmd_vel</command_topic>
+      <odometry_topic>odom</odometry_topic>
+      <odometry_frame>odom</odometry_frame>
+      <robot_base_frame>base_footprint</robot_base_frame>
+      <publish_odom>true</publish_odom>
+      <publish_odom_tf>true</publish_odom_tf>
+    </plugin>
+  </gazebo>
+
+</robot>

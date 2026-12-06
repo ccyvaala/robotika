@@ -1,0 +1,18 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/urdf/line_follower.urdf
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/ament_index/resource_index/package_run_dependencies/line_follower_description
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/ament_index/resource_index/parent_prefix_path/line_follower_description
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/environment/path.sh
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/environment/path.dsv
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/local_setup.bash
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/local_setup.sh
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/local_setup.zsh
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/local_setup.dsv
+-- Symlinking: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/package.dsv
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/ament_index/resource_index/packages/line_follower_description
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/cmake/line_follower_descriptionConfig.cmake
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/cmake/line_follower_descriptionConfig-version.cmake
+-- Up-to-date symlink: /home/nova/line_follower_ws/install/line_follower_description/share/line_follower_description/package.xml
